@@ -1,0 +1,18 @@
+ import { Link } from "react-router-dom";
+ function Navbar(){
+    return(
+        <nav>
+            
+                {/* <a href="/">Home</a>
+                <a href="/about">Students</a>
+                <a href="/services">Courses</a>
+                <a href="/contact">Contact</a>
+             */}
+             <Link to="/">Home</Link>
+             <Link to="/students">Students</Link>
+             <Link to="/courses">courses</Link>
+             <Link to="/contact">Contact</Link>
+        </nav>
+    );
+ }
+ export default Navbar;
